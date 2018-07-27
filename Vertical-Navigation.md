@@ -11,7 +11,7 @@ Vertical Navigation always resides in the left-hand sidebar of the page and can 
 ![2-level vertical navigation annotated](img/vertical-nav-2-level.png)
 
 | No. | Element | on_Click
-| -- | -- | -- | -- |
+| -- | -- | -- |
 | 1 | Menu Toggle | Show or Hide sidebar |
 | 2 | Primary Menu Item (no children) | Go to this page and make this item active/selected and set previously selected item to inactive. |
 | 3 | Primary Menu Item (with children) | Show/hide children (secondary menu) |
