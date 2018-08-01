@@ -12,14 +12,14 @@ Vertical Navigation always resides in the left-hand sidebar of the page and can 
 
 | No. | Element | on_Click
 | -- | -- | -- |
-| 1 | Menu Toggle | Show or Hide sidebar |
-| 2 | Primary Menu Item (no children) | Go to this page and make this item active/selected and set previously selected item to inactive. |
+| 1 | Menu Toggle | Show or Hide sidebar. Note that clicking outside of the menu will not close the menu. The menu will be hidden only when clicking the menu toogle or selecting an item if on mobile. |
+| 2 | Primary Menu Item (no children) | Go to this page and make this item active/selected and set previously selected item to inactive. If on mobile, hide the menu.|
 | 3 | Primary Menu Item (with children) | Show/hide children (secondary menu) |
-| 4 | Secondary Menu Item | Go to this page and make this item active/selected and set any previously selected secondary item to inactive. Also set the state of the parent primary item to selected (if not already selected) and set previously selected primary item to inactive. |
+| 4 | Secondary Menu Item | Go to this page and make this item active/selected and set any previously selected secondary item to inactive. Also set the state of the parent primary item to selected (if not already selected) and set previously selected primary item to inactive. If on mobile, hide the menu.|
 
-### Defaults
-Upon loading the menu for the first time, the first primary menu item should be selected (and displayed). If this item has children, it should be shown in the open state with the first secondary page will be selected (and displayed).
-
+#### Defaults (on_Load)
+* The first primary menu item should be selected (and displayed). If this item has children, it should be shown in the open state with the first secondary page will be selected (and displayed).
+* The menu sidebar will be hidden by default if viewing on a mobile device. Otherwise the menu will always be initially shown.
 
 ## Styling
 _(Optional)
