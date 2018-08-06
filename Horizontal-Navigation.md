@@ -2,7 +2,7 @@
 The Horizontal Primary Navigation component provides global site-wide navigation supporting a single level of information architecture.
 
 ## Usage
-Use this component when your primary navigation consists of 5 items or less than 5 items and there are no secondary items. If you application has requires more than 5 primary items and/or includes multiple levels of hierarchy, a Vertical Menu is recommended.
+Use this component when your primary navigation consists of less than 5 items and there are no secondary items. If you application has requires 5 or more primary items and/or includes multiple levels of hierarchy, a Vertical Menu is recommended.
 
 Primary Horizontal Navigation always resides in the header area of the page and should be visible on all pages of the application.
 
@@ -16,7 +16,7 @@ Primary Horizontal Navigation always resides in the header area of the page and 
 
 
 #### Defaults (on_Load)
-* The first primary menu item should be selected (and displayed). 
+* The first primary menu item should be selected (and displayed).
 
 
 ## Styling
