@@ -108,13 +108,14 @@ const fs = require('fs');
 const fse = require('fs-extra');
 const path = require('path');
 const concat = require('concat');
-const { getStylesheetPaths, transform } = require('@patternfly/patternfly-next/scripts/ie-conversion-utils');
-const pfStylesheetsGlob = path.resolve(__dirname, './node_modules/@patternfly/patternfly-next/{components,layouts,utilities}/**/*.css');
-const patternflyBasePath = path.resolve(__dirname, './node_modules/@patternfly/patternfly-next/patternfly-base.css');
+const { getStylesheetPaths, transform } = require('@patternfly/patternfly/scripts/ie-conversion-utils');
+const pfStylesheetsGlob = path.resolve(__dirname, './node_modules/@patternfly/patternfly/{components,layouts,utilities}/**/*.css');
+const patternflyBasePath = path.resolve(__dirname, './node_modules/@patternfly/patternfly/patternfly-base.css');
 const myAppStylesheetPath = path.resolve(__dirname, './src/App/app.css');
 const toPath = './src/App/pf-ie11.css';
 const filesThatNeedPathAdjustments = [
-  path.resolve(__dirname, './node_modules/@patternfly/patternfly-next/components/BackgroundImage/background-image.css')
+  path.resolve(__dirname, './node_modules/@patternfly/patternfly/components/BackgroundImage/background-image.css'),
+path.resolve(__dirname, './node_modules/@patternfly/patternfly/components/AboutModalBox/about-modal-box.css')
 ];
 ```
 
@@ -172,7 +173,7 @@ const gatherStylesheetsToTransform = getStylesheetPaths(pfStylesheetsGlob, style
 
 ### Step 9. Concat the stylesheets and transform the CSS
 
-Pass the results from getStylesheetPaths on through to **concat**, which takes that array and stitches the stylesheets together into one long string, in memory, and returns a Promise in standard fashion for the next step. We then take that concatenated CSS string and pass it over to **transform** from `patternfly-next/scripts/ie-conversion-utils`, which takes care of the heavy lifting. `transform` takes two required params and one optional. It returns a string of CSS that’s using older formats for the modern styling properties.
+Pass the results from getStylesheetPaths on through to **concat**, which takes that array and stitches the stylesheets together into one long string, in memory, and returns a Promise in standard fashion for the next step. We then take that concatenated CSS string and pass it over to **transform** from `patternfly/scripts/ie-conversion-utils`, which takes care of the heavy lifting. `transform` takes two required params and one optional. It returns a string of CSS that’s using older formats for the modern styling properties.
 
 1. First param: **concatCss** this is the string of css returned by concat
 
@@ -207,7 +208,7 @@ fs.writeFileSync(
 );
 
 // copy assets into local directory where our stylesheets can find them
-const sourceAssetsDir = path.resolve(__dirname, './node_modules/@patternfly/patternfly-next/assets');
+const sourceAssetsDir = path.resolve(__dirname, './node_modules/@patternfly/patternfly/assets');
 const newAssetDir = path.resolve(__dirname, './src/App/assets');
 
 fse.copy(sourceAssetsDir, newAssetDir, function (error) {
