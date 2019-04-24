@@ -1,4 +1,4 @@
-# Supporting IE-11 with Patternfly 4
+# Supporting IE-11 with PatternFly 4
 Let’s get right to it, you want to use the latest Patternfly 4 (PF4) but your application is required to support IE. Don’t worry, we’ve got you covered! The PF team has identified required polyfills and pre/post-processing steps to take for basic IE-11 support. Here we’ll show you how to achieve a full page layout for your app by using raw HTML for the page structure and using a simple node script to transform your CSS into a compatible format. For a complete example of what the end resulting script may look like, see this [example ie11 stylesheet converter script](https://github.com/seanforyou23/patternfly-react-seed/blob/ie-11/consuming-app-preprocessing.js).
 
 ## The Problem… The Plan
