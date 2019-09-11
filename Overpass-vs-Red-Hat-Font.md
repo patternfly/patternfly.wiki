@@ -10,7 +10,7 @@ To only exclude old Overpass fonts, use the following rule:
   // Resolve to an empty module for overpass fonts included in SASS files.
   // This way file-loader won't parse them. Make sure this is BELOW
   // rule(s) that handle font files.
-  test: /overpass-.*\.(woff2?|ttf|eot|otf)$/,
+  test: /overpass-.*\.(woff2?|ttf|eot|otf)(\?.*$|$)/,
   loader: 'null-loader',
 },
 ```
@@ -21,7 +21,7 @@ To exclude newer Red Hat fonts, use the following rule:
   // Resolve to an empty module for overpass fonts included in SASS files.
   // This way file-loader won't parse them. Make sure this is BELOW
   // rule(s) that handle font files.
-  test: /RedHatDisplay-.*\.(woff2?|ttf|eot|otf)$/,
+  test: /RedHatDisplay-.*\.(woff2?|ttf|eot|otf)(\?.*$|$)/,
   loader: 'null-loader',
 },
 ```
@@ -30,6 +30,6 @@ Make sure to exclude the font from existing font loaders as well:
 ```
 {
   test: /\.(png|jpg|jpeg|gif|svg|woff2?|ttf|eot|otf)$/,
-  exclude: overpassTest,
+  exclude: /RedHatDisplay-.*\.(woff2?|ttf|eot|otf)(\?.*$|$)/,
 }
 ```
