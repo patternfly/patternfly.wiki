@@ -15,6 +15,14 @@ To only exclude old Overpass fonts, use the following rule:
 },
 ```
 
+Make sure to exclude the font from existing font loaders as well:
+```
+{
+  test: /\.(png|jpg|jpeg|gif|svg|woff2?|ttf|eot|otf)$/,
+  exclude: /overpass-.*\.(woff2?|ttf|eot|otf)(\?.*$|$)/
+}
+```
+
 To exclude newer Red Hat fonts, use the following rule:
 ```
 {
@@ -30,6 +38,6 @@ Make sure to exclude the font from existing font loaders as well:
 ```
 {
   test: /\.(png|jpg|jpeg|gif|svg|woff2?|ttf|eot|otf)$/,
-  exclude: /RedHatDisplay-.*\.(woff2?|ttf|eot|otf)(\?.*$|$)/,
+  exclude: /RedHatDisplay-.*\.(woff2?|ttf|eot|otf)(\?.*$|$)/
 }
 ```
