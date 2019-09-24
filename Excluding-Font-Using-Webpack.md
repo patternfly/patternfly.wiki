@@ -2,7 +2,7 @@
 If you would like to use Red Hat fonts instead of Overpass, simply add the class `.pf-m-redhat-font` to an element that wraps your application (ideally `<html>` or `<body>`) to adopt the CSS changes that introduce the Red Hat fonts into PatternFly.
 
 # Compiling SASS with Webpack
-If you only want to include one version of our font in your Webpack bundle, you'll have to configure Webpack to not resolve a certain version of our fonts since both are included using a `url()`. This is easiest to do using a [null-loader](https://github.com/webpack-contrib/null-loader) rule.
+If you only want to include one version of our font in your Webpack bundle, you'll have to configure Webpack to not resolve a certain version of our fonts since both are included using a `url()` in both our SASS and CSS. This is easiest to do using a [null-loader](https://github.com/webpack-contrib/null-loader) rule.
 
 To only exclude old Overpass fonts, use the following rule:
 ```
