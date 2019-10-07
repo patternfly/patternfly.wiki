@@ -107,7 +107,7 @@ import './Button.css'
 
 **Please create per-example CSS files rather than use the global stylesheet.** Deep nested selectors get pulled into [patternfly-org](https://github.com/patternfly/patternfly-org) and are difficult to maintain.
 
-Ping @redallen if you're interested in using SASS and some utilities to reduce duplicated CSS for layouts/utilities like this:
+Ping @redallen if you're interested in using SASS and some mixins to reduce duplicated CSS for layouts/utilities like this:
 ```
 {
   padding: .5rem !important;
