@@ -70,6 +70,7 @@ cssPrefix: pf-c-about-modal-box
 ``````
 
 ### Adding multiple examples
+Add as many code blocks as you'd like. They will all get compiled to HTML at build time, so page performance shouldn't be affected.
 ``````
 ```hbs title=Block-level
 {{#> button button--modifier="pf-m-primary pf-m-block"}}
@@ -104,6 +105,16 @@ cssPrefix: pf-c-button
 import './Button.css'
 ``````
 
+**Please create per-example CSS files rather than use the global stylesheet.** Deep nested selectors get pulled into [patternfly-org](https://github.com/patternfly/patternfly-org) and are difficult to maintain.
+
+Ping @redallen if you're interested in using SASS and some utilities to reduce duplicated CSS for layouts/utilities like this:
+```
+{
+  padding: .5rem !important;
+  border: 2px dashed #393f44;
+}
+```
+
 #### Example DOM structure
 Due to technical constraints, the DOM looks like this: 
 ```
@@ -113,4 +124,4 @@ Due to technical constraints, the DOM looks like this:
   </div>
 </div>
 ```
-You can write selectors accordingly or globally modify the `ws-preview` class.
+You can write selectors accordingly or globally modify the `ws-preview` class. Please do not use deep selectors in the global CSS file.
